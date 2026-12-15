@@ -15,13 +15,14 @@ Trace logos, icons, and illustrations right in your browser.</p>
 
 ## Zoom in
 
-This little mountain badge started as a 256 × 192 PNG. Zoom in on the original and the edge gets fuzzy. On the SVG side, the same edge is a curve you can scale and edit.
+Look at the hair strands, the little highlights in the eyes, and the soft shading. Those details give the illustration its expression and make it a good test for a tracer.
 
-| Original PNG | Traced SVG |
+| Original JPG | Traced SVG |
 | :---: | :---: |
-| ![Original PNG enlarged, with soft edges](docs/original.webp) | ![The traced SVG at the same scale, with clean edges](docs/vector.webp) |
+| <img src="docs/illustration-original.jpg" width="360" alt="Original raster illustration with gray hair and soft shading"> | <img src="docs/illustration-traced.svg" width="360" alt="SVG trace of the same illustration"> |
 
-**This image took less than a minute to convert.** The demo finished in about 1.3 seconds. Bigger or more complex images can take longer.
+The mountain badge in the UI screenshot took **1.3 seconds** to convert, well under a minute. Bigger or more complex images can take longer.
+
 
 ## What makes it worth using?
 
